@@ -1,17 +1,36 @@
-# Calculadora de Partidas Rankeadas Sobrenatural (TVD & The Originals)
+# Calculadora de Partidas Rankeadas Sobrenatural
 
-Segundo desafio de lógica de programação em **JavaScript** (DIO), adaptado para o universo sobrenatural de **The Vampire Diaries** e **The Originals**.
+Desafio de lógica de programação da **DIO** em **JavaScript**, adaptado para personagens de *The Vampire Diaries* e *The Originals*.
 
-## O que foi utilizado
-- **Variáveis e listas:** armazenamento dos personagens e suas quantidades de vitórias e derrotas.
-- **Funções com parâmetros e retorno:** cálculo do saldo de rankeadas (`vitórias - derrotas`) e definição do nível correspondente.
-- **Laço de repetição (`for`):** percorre toda a lista de personagens automaticamente.
-- **Operadores de comparação e lógicos (`<`, `>=`, `<=`, `&&`):** avaliam o saldo para classificar o nível.
-- **Estruturas de decisão (`if / else if / else`):** determinam o nível final de cada personagem.
-- **Indentação:** recuo organizado dos blocos de código para deixar a estrutura clara e fácil de manter.
+O programa calcula o saldo de partidas rankeadas de cada personagem (`vitórias - derrotas`) e classifica o nível correspondente.
+
+## Conceitos praticados
+
+- Variáveis, objetos e arrays
+- Funções com parâmetros e retorno
+- Operadores aritméticos e de comparação
+- Estruturas de decisão (`if / else if / else`)
+- Laço de repetição (`for...of`)
+- Organização e indentação do código
 
 ## Como executar
-Com o [Node.js](https://nodejs.org/) instalado, rode no terminal:
+
+Com o [Node.js](https://nodejs.org/) instalado, execute na pasta do projeto:
 
 ```bash
 node calculadora-rankeadas-sobrenatural.js
+```
+
+## Exemplo de saída
+
+```text
+Marcel Gerard -> O Herói tem de saldo de 122 e está no nível de Imortal
+Freya Mikaelson -> O Herói tem de saldo de 108 e está no nível de Imortal
+Matt Donovan -> O Herói tem de saldo de 1 e está no nível de Ferro
+```
+
+## Autor
+
+**Luiz Paulo** — AI Builder em formação, estudando lógica de programação e JavaScript.
+
+> Projeto de estudo, sem fins comerciais. Os personagens citados pertencem aos seus respectivos criadores.
